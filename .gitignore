@@ -2,3 +2,6 @@
 *.txt
 # VSCode settings
 .vscode
+
+#Random
+.DS_Store
